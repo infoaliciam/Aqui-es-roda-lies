@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacte · Aquí és roda-lies</title>
+    <meta name="description" content="Contacta amb Aquí és roda-lies, mira el videoblog i surt al nostre mapa cinèfil.">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logotip d'Aquí és roda-lies: una claqueta de cinema">
+                <div>Aquí és <span>roda-lies</span></div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inici</a></li>
+                    <li><a href="rutes.html">Rutes de Pel·lícula</a></li>
+                    <li><a href="impacte.html">Impacte Local</a></li>
+                    <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <span class="badge">Contacte</span>
+        <h1>Prepara la claqueta</h1>
+        <p>Escriu-nos, mira el videoblog i surt al nostre mapa cinèfil.</p>
+    </section>
+
+    <main>
+       
+        <section class="section">
+            <div class="container contact-grid">
+                <div class="contact-text">
+                    <span class="eyebrow">Col·labora</span>
+                    <h2>Tens una localització de pel·lícula al teu barri o vols col·laborar?</h2>
+                    <p>Si gestiones un bar, una botiga o una entitat local a prop d'algun escenari de rodatge i vols aparèixer a les nostres rutes, escriu-nos i prepara la claqueta.</p>
+                    <p class="footer-meta">CFGS Màrqueting i Publicitat · Mòdul 0931 Màrqueting Digital</p>
+                </div>
+
+                <div class="contact-panel">
+                    <form class="contact-form" onsubmit="alert('Gràcies! El teu missatge s\'ha enviat correctament.'); return false;">
+                        <input type="text" placeholder="El teu nom o nom del comerç" aria-label="El teu nom o nom del comerç" required>
+                        <input type="email" placeholder="El teu correu electrònic" aria-label="El teu correu electrònic" required>
+                        <textarea rows="4" placeholder="Explica'ns quina pel·lícula s'ha rodat o com vols col·laborar." aria-label="El teu missatge" required></textarea>
+                        <button type="submit">Enviar missatge</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="video-section" id="videoblog">
+            <div class="container">
+                <span class="eyebrow" style="color:var(--turquesa)">Videoblog</span>
+                <h2 class="section-title">La Rambla de Gavà (Cinema vs. Realitat)</h2>
+                <p class="section-sub">Mira com canvia un mateix lloc entre la pantalla i el carrer.</p>
+                <div class="video-wrap">
+                    <video controls preload="metadata" poster="img/rambla-gava.jpg">
+                        <source src="img/videoblog.mp4" type="video/mp4">
+                        El teu navegador no pot reproduir aquest vídeo.
+                    </video>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   
+    <section class="cta-band">
+        <h2>Vols descobrir més secrets de rodatge o col·laborar amb nosaltres?</h2>
+        <p>Coneixes algun racó del teu barri on s'hagi rodat una escena mítica o tens un comerç local i vols sortir al nostre mapa cinèfil? <a href="https://docs.google.com/forms/d/e/1FAIpQLSeWW5dB5HOMMBCmRw7JSMj6ZALhcHlNRS1hWPtlPlTEVARMGg/viewform?usp=publish-editor" target="_blank" rel="noopener">Escriu-nos a través del formulari de contacte</a> i prepara la claqueta!</p>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">Aquí és <span>roda-lies</span></div>
+            <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="rutes.html">Rutes de Pel·lícula</a></li>
+                <li><a href="impacte.html">Impacte Local</a></li>
+                <li><a href="contacte.html">Contacte</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Aquí és roda-lies · Turisme cinematogràfic pel Baix Llobregat</span>
+            <span>CFGS Màrqueting i Publicitat · Mòdul 0931 Màrqueting Digital</span>
+        </div>
+    </footer>
+
+</body>
+</html>
